@@ -90,17 +90,6 @@ The bar owns a `SelectedSettlersHandler`, the same class the vanilla settlement 
 
 On a click, the bar selects the settler through that handler and sends the game's `PacketOpenPartyConfig` after setting `PartyConfigContainerForm.startInCommand`, which opens the vanilla party menu directly on its command view. The mod adds no commands of its own. Sending settlers home or to a guard position is the game's own command system working on the selection the bar made.
 
-```mermaid
-sequenceDiagram
-    participant Player
-    participant Bar as Party bar
-    participant Server
-    Player->>Bar: Click a portrait
-    Note right of Bar: Select the settler with the game's SelectedSettlersHandler
-    Bar->>Server: PacketOpenPartyConfig (start on the command view)
-    Server-->>Player: The vanilla party menu opens
-    Note over Player,Server: Commands are then given with the game's own controls
-```
 
 ## Installation
 
