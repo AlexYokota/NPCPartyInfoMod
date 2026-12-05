@@ -10,25 +10,25 @@ A Necesse mod that adds an RPG-style party view to the left side of the screen: 
 
 Once a few settlers follow you, it is hard to tell who is still with you, who is hurt and who teleported home. NPC Party Info lists every settler in your adventure party as a portrait with a name, a health bar and their equipped weapon, and keeps that list in sync with the game. Clicking a portrait selects the settler and opens the game's own command menu, so you can send one settler or a whole group where you want them without searching for them first.
 
-![A settler selected through the party bar, with the vanilla command panel open](preview1.png)
+![The party bar in a single column](preview1.png)
+
+*A smaller party fits into a single column.*
+
+![A settler selected through the party bar, with the vanilla command panel open](preview2.png)
 
 *Clicking a portrait selects the settler and opens the vanilla settler panel with its commands and the party inventory.*
 
-![The tooltip shown when hovering a party entry](preview2.png)
+![The tooltip shown when hovering a party entry](preview3.png)
 
 *The party bar with two columns and the hover tooltip showing a settler's name and health.*
 
-![The party bar in a full game view](preview3.png)
+![The party bar in a full game view](preview4.png)
 
 *In play: twelve followers in two columns with their weapon icons next to the names.*
 
-![Two settlers selected at once](preview4.png)
+![Two settlers selected at once](preview5.png)
 
 *Several settlers selected at once, ready to receive a command together.*
-
-![The party bar in a single column](preview5.png)
-
-*A smaller party fits into a single column.*
 
 ## Features
 
